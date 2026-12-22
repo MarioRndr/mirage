@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.miragetv.launcher'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.miragetv.launcher'
+        minSdk 28
+        targetSdk 28
+        versionCode 1
+        versionName '0.1-test'
+    }
+}
